@@ -1,3 +1,6 @@
 .discType{
     list-style-type: disc;
 }
+.circleType{
+    list-style-type: circle;
+}
